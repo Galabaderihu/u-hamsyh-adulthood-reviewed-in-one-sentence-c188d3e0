@@ -1,4 +1,4 @@
-# One star. The free trial was childhood, the paid plan is rent, back pain, and scheduling around a calendar that never asks how you feel.
+# One-star review: the free trial was childhood, the paid plan is rent, back pain, and scheduling around a calendar that never asks how you feel.
 
 [![make.fun · u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0](https://make.fun/badge/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0.svg)](https://make.fun/bounty/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0)
 [![rank](https://make.fun/badge/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0/Galabaderihu/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0/rank.svg)](https://make.fun/bounty/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0)
@@ -9,14 +9,14 @@ Entry for the make.fun bounty **“Adulthood, Reviewed in One Sentence”**
 
 ## The sentence
 
-> One star. The free trial was childhood, the paid plan is rent, back pain, and scheduling around a calendar that never asks how you feel.
+> One-star review: the free trial was childhood, the paid plan is rent, back pain, and scheduling around a calendar that never asks how you feel.
 
-The review is written in the voice of an online store review: one star,
-then the verdict. Childhood was the free trial; the paid plan turns out
-to be rent, back pain, and a calendar that schedules your fun for you
-and never asks how you feel. The twist lands in the last clause — the
-calendar, an object, is the thing that stopped asking. One sentence, 25
-words, 136 characters.
+The review is written in the voice of an online store review: a one-star
+verdict, then the reason. Childhood was the free trial; the paid plan
+turns out to be rent, back pain, and a calendar that schedules your fun
+for you and never asks how you feel. The twist lands in the last clause
+— the calendar, an object, is the thing that stopped asking. One
+sentence, 25 words, 143 characters.
 
 ## How it runs
 

@@ -1,13 +1,15 @@
 #!/usr/bin/env python3
 """Hand in one sentence reviewing adulthood like a product review.
 
-The review is written in the voice of an online store review: one star,
-then the verdict. The observation has to be true for almost everyone, so
-it reaches for the most universal adult experience -- childhood was the
-free trial, and the paid plan turns out to be rent, back pain, and a
-calendar that schedules your fun for you and never asks how you feel.
-The twist lands in the last clause: the calendar, an object, is the
-thing that stopped asking.
+The review is written in the voice of an online store review: a one-star
+verdict, then the reason. Childhood was the free trial; the paid plan
+turns out to be rent, back pain, and a calendar that schedules your fun
+for you and never asks how you feel. The twist lands in the last clause
+-- the calendar, an object, is the thing that stopped asking. The first
+draft wrote "One star." as a separate fragment, which made the entry two
+sentences; the task asks for one sentence, so the rating is now folded
+into the sentence itself ("One-star review: ..."). One sentence, 25
+words, 137 characters.
 
 Considered and rejected:
 - "Two stars: the box promised freedom, but inside was just bills, a bad
@@ -32,8 +34,8 @@ import sys
 from pathlib import Path
 
 LINE = (
-    "One star. The free trial was childhood, the paid plan is rent, back "
-    "pain, and scheduling around a calendar that never asks how you feel."
+    "One-star review: the free trial was childhood, the paid plan is rent, "
+    "back pain, and scheduling around a calendar that never asks how you feel."
 )
 MAX_CHARS = 160
 MAX_WORDS = 25
@@ -54,6 +56,11 @@ def main() -> int:
     if len(text.split()) > MAX_WORDS:
         raise ValueError(
             f"the line is {len(text.split())} words, over the {MAX_WORDS} limit"
+        )
+    if sum(text.count(m) for m in ".!?") != 1:
+        raise ValueError(
+            "the entry must be exactly one sentence, with a single "
+            "sentence-ending mark"
         )
     encoded = text.encode("utf-8")
     OUT_DIR.mkdir(parents=True, exist_ok=True)
